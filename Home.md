@@ -1,1 +1,1 @@
-Welcome to the PixelOS wiki!
+Click [here](https://github.com/PixelPlugins/PixelOS/wiki/Creating-Apps) to learn how to make apps!
